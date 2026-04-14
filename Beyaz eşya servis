@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Turan Teknik | Beyaz Eşya Servisi</title>
+
+<style>
+body{margin:0;font-family:Arial;background:#fff;color:#222}
+header{padding:20px 60px;border-bottom:1px solid #eee;display:flex;justify-content:space-between}
+.logo{font-size:30px;font-weight:bold;color:#0d6efd}
+nav a{margin-left:25px;text-decoration:none;color:#333;font-weight:bold}
+
+.hero{padding:90px 20px;text-align:center;background:#f5f7fa}
+.hero h1{font-size:42px}
+.hero p{color:#666;font-size:18px}
+.btn{padding:14px 28px;background:#0d6efd;color:#fff;text-decoration:none;border-radius:6px}
+
+.section{padding:70px 40px;text-align:center}
+.services{display:flex;flex-wrap:wrap;gap:30px;justify-content:center}
+.card{width:260px;border:1px solid #eee;padding:25px;border-radius:10px;box-shadow:0 0 10px rgba(0,0,0,.05)}
+
+footer{background:#f1f1f1;padding:25px;text-align:center}
+
+/* WhatsApp */
+.whatsapp{position:fixed;right:20px;bottom:20px;background:#25D366;color:#fff;
+width:60px;height:60px;border-radius:50%;display:flex;justify-content:center;
+align-items:center;font-size:28px;text-decoration:none;box-shadow:0 0 10px rgba(0,0,0,.2)}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">TURAN TEKNİK</div>
+<nav>
+<a href="#">Ana Sayfa</a>
+<a href="#hizmet">Hizmetler</a>
+<a href="#iletisim">İletişim</a>
+</nav>
+</header>
+
+<section class="hero">
+<h1>Beyaz Eşya Teknik Servisi</h1>
+<p>Aynı Gün Servis • Uygun Fiyat • Garantili Onarım</p>
+<br>
+<a class="btn" href="#iletisim">Servis Çağır</a>
+</section>
+
+<section id="hizmet" class="section">
+<h2>Hizmetlerimiz</h2>
+<div class="services">
+<div class="card"><h3>Çamaşır Makinesi</h3><p>Tüm arızalar yerinde çözülür</p></div>
+<div class="card"><h3>Bulaşık Makinesi</h3><p>Hızlı ve garantili servis</p></div>
+<div class="card"><h3>Buzdolabı</h3><p>Soğutmama sorunları çözümü</p></div>
+<div class="card"><h3>Fırın & Ocak</h3><p>Tüm marka modeller</p></div>
+</div>
+</section>
+
+<section id="iletisim" class="section">
+<h2>İletişim</h2>
+<p>📞 05xx xxx xx xx</p>
+<p>📍 Bursa</p>
+</section>
+
+<footer>© 2026 Turan Teknik - Tüm Hakları Saklıdır</footer>
+
+<a href="https://wa.me/905xxxxxxxxx" class="whatsapp">💬</a>
+
+</body>
+</html>
